@@ -40,7 +40,7 @@ PRODUCT_ENFORCE_ARTIFACT_PATH_REQUIREMENTS := false
 # Broadcom Wi-Fi config still uses the Android.mk wpa_supplicant.conf
 FORCE_USE_ANDROIDMK_FOR_WPA_CONF := true
 
-TARGET_PREBUILT_KERNEL := device/google/pantah-kernels/6.12/Image.lz4
+TARGET_PREBUILT_KERNEL := device/google/pantah-kernels/6.1/Image.lz4
 # Boot animation resolution
 TARGET_BOOT_ANIMATION_RES := 1080
 
