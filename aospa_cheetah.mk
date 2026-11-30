@@ -15,6 +15,9 @@ $(call inherit-product, $(DEVICE_PATH)/aosp_$(DEVICE_CODENAME).mk)
 # Enable Penguin OS blur (sets ro.custom.blur.enable)
 TARGET_USES_BLUR := true
 
+# Under-display fingerprint: ship UDFPS icon and animation packs
+TARGET_HAS_UDFPS := true
+
 # Inherit Penguin OS (AOSPA) configuration
 $(call inherit-product, vendor/aospa/target/product/aospa-target.mk)
 
