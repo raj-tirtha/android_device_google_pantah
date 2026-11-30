@@ -50,3 +50,8 @@ PRODUCT_PACKAGE_OVERLAYS += $(DEVICE_PATH)/overlay-penguin
 $(call inherit-product, $(VENDOR_PATH)/$(DEVICE_CODENAME)-vendor.mk)
 
 endif
+
+# Pixel Camera (fetched by penguin-setup.sh)
+ifneq ($(wildcard vendor/google/camera/GoogleCamera.apk),)
+PRODUCT_PACKAGES += GoogleCamera
+endif
